@@ -1,0 +1,12 @@
+name: Masonry course
+summary: This course format displays all sections like a masonry build brick wall.
+description: |
+  This course format displays all sections like a masonry build brick wall.
+  Using YUI (http://yui-masonry.appspot.com/), every section is dynamically placed into a fluent style page.
+  Each section can have a different background color. 
+labels:
+  - fully-free
+category: format
+links:
+  docs: https://github.com/ewallah/moodle-format_masonry/README.md
+  issues: https://github.com/ewallah/moodle-format_masonry/issues
