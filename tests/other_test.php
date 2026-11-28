@@ -24,7 +24,9 @@
  */
 
 namespace format_masonry;
+
 use PHPUnit\Framework\Attributes\CoversNothing;
+
 /**
  * format_masonry related other unit tests
  *

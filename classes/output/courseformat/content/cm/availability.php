@@ -22,6 +22,7 @@
  * @author    Renaat Debleu <info@eWallah.net>
  * @license   http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
+
 namespace format_masonry\output\courseformat\content\cm;
 
 use core_courseformat\output\local\content\cm\availability as availability_base;

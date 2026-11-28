@@ -287,10 +287,14 @@ final class masonry_test extends advanced_testcase {
         $this->assertEquals($course->fullname, $this->course->fullname);
         $modinfo = $format->get_modinfo();
         $sections = $modinfo->get_section_info_all();
-        $section = new stdClass();
-        $section->section = $sections[1]->section;
-
-        $format->section_action($section, 'hide', 1);
+        foreach ($sections as $key => $section) {
+            if ($key == 0) {
+                // We cannot hide section 0.
+                continue;
+            }
+            $nsection = $modinfo->get_section_info($section->section);
+            $format->section_action($nsection, 'hide', 1);
+        }
     }
 
     /**
